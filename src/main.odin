@@ -9,7 +9,7 @@ pd_api: ^playdate.Api
 frame: u32 = 0
 
 // Net test state
-NET_SERVER :: "192.168.1.7"
+NET_SERVER :: "YOUR_SERVER_IP"
 NET_PORT :: c.int(9000)
 
 tcp_conn: ^playdate.TCP_Connection

@@ -47,13 +47,25 @@ git clone https://github.com/samuelmueller-dev/odin-playdate.git libs/odin-playd
 cp -R build/out/nettest.pdx /Volumes/PLAYDATE/Games/
 ```
 
+### Configure server IP
+
+Edit `src/main.odin` and replace `YOUR_SERVER_IP` with your machine's local IP:
+
+```odin
+NET_SERVER :: "192.168.1.100"  // ← your machine's IP
+```
+
+Find your IP with `ifconfig` (macOS/Linux) or `ipconfig` (Windows).
+
 ### Run the echo server
+
+On the machine you set as `NET_SERVER`:
 
 ```sh
 python3 echo_server.py
 ```
 
-Update the server IP in `src/main.odin` to match your machine's local IP before building.
+The server listens on port 9000, echoes all data back, and logs per-ping RTT with a summary on disconnect.
 
 ## Files
 

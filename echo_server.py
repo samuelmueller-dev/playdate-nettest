@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""TCP echo server for grid-battle networking spike test.
+"""TCP echo server for Playdate WiFi RTT measurement.
 
 Usage:
-    python3 tools/echo_server.py
+    python3 echo_server.py
 
 Echoes back all received bytes. The client embeds its measured RTT in each
 8-byte ping packet (4 bytes timestamp + 4 bytes last RTT). The server
@@ -85,7 +85,7 @@ def log(msg):
 
 def main():
     with open(LOG_FILE, "w") as f:
-        f.write(f"=== Grid Battle Net Test Results ===\n")
+        f.write(f"=== Playdate Net Test Results ===\n")
         f.write(f"Started: {time.strftime('%Y-%m-%d %H:%M:%S')}\n")
         f.write(f"Port: {PORT}\n\n")
 
