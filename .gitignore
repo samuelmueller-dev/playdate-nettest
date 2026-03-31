@@ -1,0 +1,6 @@
+build/
+*.o
+*.elf
+*.pdx
+*.a
+.DS_Store

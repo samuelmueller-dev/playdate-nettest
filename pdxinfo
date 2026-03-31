@@ -1,0 +1,6 @@
+name=NetTest
+author=Samuel Mueller
+description=Network latency test
+bundleID=com.samuelmueller.nettest
+version=0.1.0
+buildNumber=1
